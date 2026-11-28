@@ -1,0 +1,13 @@
+[build]
+  command = "pnpm --filter admin build"
+  publish = "apps/admin/.next"
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_SHA -- apps/admin packages/"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+[[redirects]]
+  from = "/api/v1/*"
+  to = "https://denimisia-api-im1x.onrender.com/api/v1/:splat"
+  status = 200
+  force = true

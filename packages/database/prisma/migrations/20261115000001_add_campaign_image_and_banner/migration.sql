@@ -1,0 +1,5 @@
+-- AlterTable
+ALTER TABLE "Campaign"
+  ADD COLUMN IF NOT EXISTS "imageUrl" TEXT,
+  ADD COLUMN IF NOT EXISTS "linkUrl" TEXT,
+  ADD COLUMN IF NOT EXISTS "bannerPosition" TEXT DEFAULT 'top';
