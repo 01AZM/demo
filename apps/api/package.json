@@ -58,7 +58,7 @@
     "ioredis": "^5.10.1",
     "isomorphic-dompurify": "^2.28.0",
     "multer": "^2.1.1",
-    "nestjs-pino": "^4.6.1",
+    "nestjs-pino": "^5.3.2",
     "okapibm25": "^1.4.1",
     "passport": "^0.7.0",
     "passport-jwt": "^4.0.1",
